@@ -377,6 +377,7 @@ a {
 
 .hero {
   position: relative;
+  overflow-x: clip;
   padding: clamp(150px, 18vw, 220px) 0 clamp(88px, 12vw, 150px);
 }
 

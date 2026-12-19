@@ -1,0 +1,85 @@
+/* Wilderness Run — game page, player guide and privacy */
+.wr { padding-top: 88px; --trail: #ffac71; }
+.wr-nav, .wr-nav a, .wr-actions { display:flex; align-items:center; gap: 14px; flex-wrap:wrap; }
+.wr-nav { gap:24px; margin-bottom:18px; padding:14px 0; border-top:1px solid var(--line); }
+.wr-nav a { font-size:.95rem; color:var(--muted-strong); text-decoration:none; font-weight:650; min-height:44px; }
+.wr-nav a:first-child { margin-right:auto; color:white; font-weight:850; letter-spacing:-.04em; font-size:1.22rem; }
+.wr-nav img { border-radius:10px; }
+.wr-nav a:hover, .wr-nav a[aria-current], .wr .text-link { color:var(--trail); }
+.wr-hero, .wr-card { position:relative; isolation:isolate; border-radius:24px; overflow:hidden; background-color:#071321; }
+.wr-hero { padding:clamp(40px,5vw,78px); background-image:linear-gradient(90deg,#031120f7 0%,#051425d6 24%,#05142577 44%,transparent 68%),url("mountain.jpg"); background-position:center; background-size:cover; box-shadow:inset 0 0 0 1px #d1ecff36; }
+.wr-hero > div { max-width:415px; }
+.wr .wr-kicker, .wr-card .project-meta { color:var(--trail,#ffbb86); letter-spacing:.13em; text-transform:uppercase; font:700 .78rem/1.5 var(--font-mono); margin:0; }
+.wr h1, .wr h2 { color:#f5f8fb; font-weight:880; line-height:1.04; letter-spacing:-.05em; margin:0; text-wrap:balance; }
+.wr-hero h1 { margin:24px 0; text-transform:uppercase; font-family:var(--font-display); font-weight:1000; font-size:clamp(3.25rem,6.1vw,6.5rem); font-style:italic; line-height:.9; letter-spacing:-.035em; transform:scaleX(.89); transform-origin:left; }
+.wr-hero em { color:#ff9559; font-size:1.42em; }
+.wr p, .wr li { color:var(--muted-strong); font-size:1.06rem; margin:0 0 1em; }
+.wr-hero p:not(.wr-kicker) { color:#fff; text-shadow:0 1px 5px #041321; }
+.wr-actions { margin-top:28px; }
+.wr .button-primary { background:#ff9d64; border-color:#ff9d64; color:#10151f; }
+.wr .button-primary:hover { background:#ffc297; }
+.wr .button:not(.button-primary) { background:#0b192aad; }
+.wr .button:not(.button-primary):hover { border-color:var(--trail); }
+.wr-trails { scroll-margin-top:60px; padding:clamp(52px,7vw,96px) 0 42px; }
+.wr-trails h2 { font-size:clamp(2rem,4vw,3.5rem); margin:13px 0 20px; }
+.wr-trails p { max-width:720px; }
+.wr-frames { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:16px; margin-top:32px; }
+.wr-frames figure { margin:0; }
+.wr-frames a { display:block; border-radius:16px; overflow:hidden; }
+.wr-frames img { width:100%; height:auto; display:block; }
+.wr-frames a:hover { outline:2px solid var(--trail); }
+.wr-frames figcaption { color:var(--muted); font-size:.86rem; margin-top:14px; }
+.wr-frames strong { display:block; color:var(--text); font-size:1rem; }
+.wr-features { display:grid; grid-template-columns:repeat(3,1fr); gap:36px; padding:48px 0 18px; border-top:1px solid var(--line); }
+.wr-features h2 { font-size:1.65rem; margin-bottom:16px; }
+.wr-end { padding:28px 0 76px; border-top:1px solid var(--line); }
+.wr-doc { max-width:1050px; overflow-wrap:anywhere; }
+.wr-doc header { padding:clamp(32px,5vw,64px) 0; }
+.wr-doc h1 { font-size:clamp(2.8rem,6.5vw,5.2rem); margin:12px 0 20px; }
+.wr-doc header p { max-width:650px; }
+.wr-doc section { display:grid; grid-template-columns:1fr 2.45fr; gap:46px; padding:40px 0 22px; border-top:1px solid var(--line); scroll-margin-top:85px; }
+.wr-doc section:target h2 { color:var(--trail); }
+.wr-doc h2 { font-size:clamp(1.5rem,2.5vw,2rem); line-height:1.15; }
+.wr-doc strong { color:var(--text); }
+.wr-doc section a { color:#79e5fa; text-underline-offset:3px; }
+.wr-doc ul { padding-left:1.2em; margin:0; }
+.project-card.wr-card { grid-column:1/-1; min-height:408px; }
+.wr-card > img, .wr-card::before { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 45%; z-index:-2; }
+.wr-card::before { content:""; z-index:-1; background:linear-gradient(90deg,#04111ff7,#04111fcc 30%,transparent 75%); }
+.wr-card .project-card-content { max-width:min(46%,505px); padding:40px; }
+.wr-card .project-meta { font-size:.68rem; }
+.wr-card p { color:#edf5ff; text-shadow:0 1px 4px #031528; }
+.wr-card .project-card-arrow { background:#04111fba; }
+@media (max-width:900px) {
+  .wr-frames { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .wr-features { grid-template-columns:1fr; gap:14px; }
+  .wr-doc section { grid-template-columns:1fr; gap:16px; padding:32px 0 14px; }
+  .wr-hero { background-image:linear-gradient(90deg,#031120f5,#031120b5 46%,transparent 94%),url("mountain.jpg"); }
+  .wr-card .project-card-content { max-width:56%; padding:26px; }
+}
+@media (max-width:700px) {
+  .wr { padding-top:76px; }
+  .wr-nav { gap:12px; margin:0 auto 10px; }
+  .wr-nav a { font-size:.86rem; gap:8px; }
+  .wr-nav a:first-child { font-size:1rem; }
+  .wr-nav img { width:32px; height:32px; }
+  .wr-hero, .project-card.wr-card { background-color:#081727; padding:0; }
+  .wr-hero { background-image:linear-gradient(to bottom,transparent 0%,#08172700 25vw,#081727 51vw),url("mountain.jpg"); background-size:100% 100%,100% auto; background-repeat:no-repeat; background-position:top; }
+  .wr-hero > div { padding:44vw 22px 32px; max-width:100%; }
+  .wr-hero h1 { margin:18px 0; font-size:11.65vw; }
+  .wr .wr-kicker { font-size:.69rem; }
+  .wr-actions { gap:10px; }
+  .wr .button { padding:12px 15px; font-size:.87rem; }
+  .wr-frames { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 12px; }
+  .wr-frames figure:last-child { grid-column:1/-1; width:calc(50% - 6px); justify-self:center; }
+  .wr-card > img { height:auto; }
+  .wr-card::before { background:linear-gradient(transparent 24vw,#081727 51vw); }
+  .wr-card .project-card-content { max-width:none; padding:44vw 22px 34px; }
+  .wr-card .project-card-arrow { top:14px; right:14px; }
+  .wr-card h3 { margin:18px 0 12px; }
+}
+@media (max-width:347px) {
+  .wr-nav a:first-child { width:100%; }
+  .wr-nav { gap:0 20px; }
+  .wr-hero h1 { font-size:10vw; }
+}

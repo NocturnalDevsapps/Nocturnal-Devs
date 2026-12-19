@@ -2,6 +2,10 @@
 
 Source for [Nocturnal Devs](https://www.nocturnaldevs.com/), an independent product studio building mobile apps, games and location-first web products.
 
+## Wilderness Run
+
+The [game overview](https://www.nocturnaldevs.com/projects/wilderness-run/), [support guide](https://www.nocturnaldevs.com/support/wilderness-run/) and [privacy policy](https://www.nocturnaldevs.com/privacy-policy/wilderness-run/) are linked from the app. Keep these paths and the privacy page’s `#delete-data` anchor stable. Replace “Coming soon” with verified store links once the game is publicly available. The existing privacy policy at `/privacy-policy/` covers Gridlock Escape.
+
 ## Directory projects
 
 - [Head Spa Scout](https://headspascout.com/) — a research-backed U.S. directory for finding and comparing head spa services.

@@ -4,7 +4,7 @@ Source for [Nocturnal Devs](https://www.nocturnaldevs.com/), an independent prod
 
 ## Wilderness Run
 
-The [game overview](https://www.nocturnaldevs.com/projects/wilderness-run/), [support guide](https://www.nocturnaldevs.com/support/wilderness-run/) and [privacy policy](https://www.nocturnaldevs.com/privacy-policy/wilderness-run/) are linked from the app. Keep these paths and the privacy page’s `#delete-data` anchor stable. Replace “Coming soon” with verified store links once the game is publicly available. The existing privacy policy at `/privacy-policy/` covers Gridlock Escape.
+The [game overview](https://www.nocturnaldevs.com/projects/wilderness-run/), [support guide](https://www.nocturnaldevs.com/support/wilderness-run/) and [privacy policy](https://www.nocturnaldevs.com/privacy-policy/wilderness-run/) are linked from the app. Keep these paths and the privacy page’s `#delete-data` anchor stable. The [Android listing](https://play.google.com/store/apps/details?id=com.omarbernard.wildernessrun) is public. Keep the AdMob publisher entry at the root of this domain. Add the iOS link once the App Store listing is public. The existing privacy policy at `/privacy-policy/` covers Gridlock Escape.
 
 ## Directory projects
 

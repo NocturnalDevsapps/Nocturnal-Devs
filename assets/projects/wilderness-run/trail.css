@@ -16,6 +16,11 @@
 .wr p, .wr li { color:var(--muted-strong); font-size:1.06rem; margin:0 0 1em; }
 .wr-hero p:not(.wr-kicker) { color:#fff; text-shadow:0 1px 5px #041321; }
 .wr-actions { margin-top:28px; }
+.wr-stores { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr)); gap:10px; max-width:375px; margin-top:22px; }
+.wr-stores .button.button-store { position:relative; min-width:0; padding-inline:7px; justify-content:center; text-align:center; }
+.wr-trail-link { margin-top:8px; }
+.wr-trail-link::after { content:"↓"; }
+.wr-trail-link:hover::after { transform:translateY(3px); }
 .wr .button-primary { background:#ff9d64; border-color:#ff9d64; color:#10151f; }
 .wr .button-primary:hover { background:#ffc297; }
 .wr .button:not(.button-primary) { background:#0b192aad; }
@@ -46,10 +51,15 @@
 .project-card.wr-card { grid-column:1/-1; min-height:408px; }
 .wr-card > img, .wr-card::before { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 45%; z-index:-2; }
 .wr-card::before { content:""; z-index:-1; background:linear-gradient(90deg,#04111ff7,#04111fcc 30%,transparent 75%); }
-.wr-card .project-card-content { max-width:min(46%,505px); padding:40px; }
+/* Keep the whole card linked to the game, with separate store targets above it. */
+.wr-card .project-card-content { position:static; max-width:min(46%,505px); padding:40px; }
+.wr-card h3 a { color:inherit; text-decoration:none; }
+.wr-card h3 a::after { content:""; position:absolute; inset:0; }
+.wr-card .wr-stores .button { background:#091829df; border-color:#ffb486ad; }
+.wr-card .wr-stores .button:hover { background:#162a40; border-color:#ffbb86; }
 .wr-card .project-meta { font-size:.68rem; }
 .wr-card p { color:#edf5ff; text-shadow:0 1px 4px #031528; }
-.wr-card .project-card-arrow { background:#04111fba; }
+.wr-card .project-card-arrow { background:#04111fba; pointer-events:none; }
 @media (max-width:900px) {
   .wr-frames { grid-template-columns:repeat(3,minmax(0,1fr)); }
   .wr-features { grid-template-columns:1fr; gap:14px; }

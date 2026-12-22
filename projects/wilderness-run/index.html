@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wilderness Run for iOS and Android | Nocturnal Devs</title>
-  <meta name="description" content="Get Wilderness Run free on Google Play. Outrun wolves, a grizzly and a crocodile across seven timed trails and an endless chase. Play offline on Android.">
+  <meta name="description" content="Download Wilderness Run free on the App Store or Google Play. Race through seven timed trails or take on an endless chase. Play offline on iOS and Android.">
   <meta name="theme-color" content="#07101d">
   <meta name="referrer" content="no-referrer">
   <link rel="icon" href="/assets/projects/wilderness-run/app-icon.png" type="image/png">
   <link rel="canonical" href="https://www.nocturnaldevs.com/projects/wilderness-run/">
   <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/assets/projects/wilderness-run/trail.css">
+  <link rel="stylesheet" href="/assets/projects/wilderness-run/trail.css?v=20261221">
   <meta property="og:site_name" content="Nocturnal Devs">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_CA">
   <meta property="og:title" content="Wilderness Run for iOS and Android | Nocturnal Devs">
-  <meta property="og:description" content="Get Wilderness Run free on Google Play. Outrun wolves, a grizzly and a crocodile across seven timed trails and an endless chase. Play offline on Android.">
+  <meta property="og:description" content="Download Wilderness Run free on the App Store or Google Play. Race through seven timed trails or take on an endless chase. Play offline on iOS and Android.">
   <meta property="og:url" content="https://www.nocturnaldevs.com/projects/wilderness-run/">
   <meta property="og:image" content="https://www.nocturnaldevs.com/assets/projects/wilderness-run/feature.png">
   <meta property="og:image:width" content="1024"><meta property="og:image:height" content="500">
@@ -36,7 +36,7 @@
       "@id": "https://www.nocturnaldevs.com/projects/wilderness-run/#webpage",
       "url": "https://www.nocturnaldevs.com/projects/wilderness-run/",
       "name": "Wilderness Run for iOS and Android | Nocturnal Devs",
-      "description": "Get Wilderness Run free on Google Play. Outrun wolves, a grizzly and a crocodile across seven timed trails and an endless chase. Play offline on Android.",
+      "description": "Download Wilderness Run free on the App Store or Google Play. Race through seven timed trails or take on an endless chase. Play offline on iOS and Android.",
       "isPartOf": {
         "@id": "https://www.nocturnaldevs.com/#website"
       },
@@ -46,17 +46,23 @@
       "publisher": {
         "@id": "https://www.nocturnaldevs.com/#organization"
       },
-      "dateModified": "2026-12-20"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://www.nocturnaldevs.com/projects/wilderness-run/#app",
       "name": "Wilderness Run",
-      "description": "Get Wilderness Run free on Google Play. Outrun wolves, a grizzly and a crocodile across seven timed trails and an endless chase. Play offline on Android.",
+      "description": "Download Wilderness Run free on the App Store or Google Play. Race through seven timed trails or take on an endless chase. Play offline on iOS and Android.",
       "applicationCategory": "GameApplication",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.omarbernard.wildernessrun",
+      "downloadUrl": [
+        "https://apps.apple.com/us/app/wilderness-run-endless-runner/id6849649660",
+        "https://play.google.com/store/apps/details?id=com.omarbernard.wildernessrun"
+      ],
       "isAccessibleForFree": true,
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD", "url": "https://play.google.com/store/apps/details?id=com.omarbernard.wildernessrun"},
+      "offers": [
+        {"@type": "Offer", "price": "0", "priceCurrency": "CAD", "url": "https://apps.apple.com/us/app/wilderness-run-endless-runner/id6849649660"},
+        {"@type": "Offer", "price": "0", "priceCurrency": "CAD", "url": "https://play.google.com/store/apps/details?id=com.omarbernard.wildernessrun"}
+      ],
       "operatingSystem": [
         "Android",
         "iOS"
@@ -117,10 +123,14 @@
     <div class="container">
       <section class="wr-hero">
         <div>
-          <p class="wr-kicker">Free on Android</p>
+          <p class="wr-kicker">Free on iOS and Android</p>
           <h1>Wilderness<br><em>Run</em></h1>
           <p>Carve through fresh powder with wolves at your heels. Make it to the river and watch the bubbles. A crocodile is closing in.</p>
-          <div class="wr-actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.omarbernard.wildernessrun" aria-label="Get Wilderness Run on Google Play">Get it on Google Play</a><a class="button" href="#trails">See the trails ↓</a></div>
+          <div class="wr-stores">
+            <a class="button button-primary button-store" href="https://apps.apple.com/us/app/wilderness-run-endless-runner/id6849649660" target="_blank" rel="noopener noreferrer" aria-label="Download Wilderness Run on the App Store"><span><small>Download on the</small><strong>App Store</strong></span></a>
+            <a class="button button-primary button-store" href="https://play.google.com/store/apps/details?id=com.omarbernard.wildernessrun" target="_blank" rel="noopener noreferrer" aria-label="Get Wilderness Run on Google Play"><span><small>Get it on</small><strong>Google Play</strong></span></a>
+          </div>
+          <a class="text-link wr-trail-link" href="#trails">See the trails</a>
         </div>
       </section>
       <section id="trails" class="wr-trails">

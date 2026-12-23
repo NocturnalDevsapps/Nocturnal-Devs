@@ -93,3 +93,21 @@
   .wr-nav { gap:0 20px; }
   .wr-hero h1 { font-size:10vw; }
 }
+
+/* Gameplay link and click-to-load video: keep the store buttons above it. */
+.wr-hero-links { display:flex; flex-wrap:wrap; gap:18px; }
+.wr-trailer { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,480px); gap:clamp(20px,5vw,60px); align-items:center; padding:clamp(24px,4vw,48px); margin-top:32px; border:1px solid var(--line); border-radius:24px; background:#081727; scroll-margin-top:96px; }
+.wr-trailer h2 { font-size:clamp(1.85rem,3.4vw,3rem); margin:14px 0 16px; }
+.wr-trailer-copy p { max-width:460px; }
+.wr-trailer-player { position:relative; aspect-ratio:4/3; background:#07101d; border-radius:16px; overflow:hidden; }
+.wr-trailer-player iframe, .wr-trailer-poster { display:block; width:100%; height:100%; border:0; }
+.wr-trailer-poster img { display:block; width:100%; height:100%; object-fit:cover; }
+.wr-trailer-poster:hover .wr-play-badge, .wr-trailer-poster:focus-visible .wr-play-badge { background:#ffc297; transform:translate(-50%,-50%) scale(1.08); }
+.wr-trailer-poster:focus-visible { outline:3px solid var(--trail); outline-offset:-3px; }
+.wr-play-badge { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); display:grid; place-items:center; width:72px; height:72px; border-radius:50%; color:#10151f; background:#ff9d64; font-size:1.65rem; box-shadow:0 8px 28px #0009; transition:background .2s,transform .2s; }
+.wr-video-duration { position:absolute; bottom:12px; right:12px; padding:4px 8px; border-radius:6px; background:#07101de6; color:#fff; font-size:.8rem; font-weight:700; }
+@media (max-width:700px) {
+  .wr-trailer { grid-template-columns:minmax(0,1fr); margin-top:22px; border-radius:20px; }
+  .wr-hero-links { gap:14px; }
+}
+@media (prefers-reduced-motion:reduce) { .wr-play-badge { transition:none; } }
